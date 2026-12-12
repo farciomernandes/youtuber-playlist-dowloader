@@ -1,4 +1,4 @@
-# playlist-downloader
+# Youtube Playlist Downloader
 
 Muita gente me pedia para baixar músicas do YouTube, então criei este script para automatizar isso: você cola a URL de uma playlist e ele baixa todos os vídeos como MP3.
 
